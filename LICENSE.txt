@@ -1,0 +1,31 @@
+Permafrost Mod Menu
+Copyright (c) 2026 JLEV. All rights reserved.
+
+Original project material owned by JLEV, including the menu, its documentation
+and its artwork, is proprietary. Except as separately authorized by JLEV, no
+permission is granted to copy, modify, distribute, sublicense, sell or publish
+that material. Downloading a release does not grant a public or open-source
+license. Existing permissions separately granted by JLEV remain unaffected.
+
+THIRD-PARTY MATERIAL
+
+The restrictions above apply only to original material owned by JLEV. They do
+not replace, restrict or relicense third-party components, contributions or
+assets. Those materials remain governed by their respective licenses and
+notices, including:
+
+- Dear ImGui: MIT License, Copyright (c) 2014-2026 Omar Cornut.
+- MinHook: BSD-style license, Copyright (C) 2009-2017 Tsuda Kageyu.
+- Hacker Disassembler Engine portions within MinHook: BSD-style notices,
+  Copyright (c) 2008-2009 Vyacheslav Patkov.
+- ImGui's embedded stb components, font data and other included algorithms.
+- Barlow, Rajdhani and Michroma fonts: SIL Open Font License 1.1.
+- Material Symbols: Apache License 2.0.
+
+The full license texts and notices are in THIRD_PARTY_NOTICES.txt and the
+licenses folder of every release ZIP.
+
+Retain all applicable third-party copyright, license and attribution notices
+when copying or distributing those components in source or binary form.
+Game software, game assets, trademarks and any other third-party property are
+not licensed by JLEV under this notice.

@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in the menu does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Fill in every field so the problem can be reproduced.
+  - type: input
+    id: menu-version
+    attributes:
+      label: Menu version
+      placeholder: V1.0.9
+    validations:
+      required: true
+  - type: input
+    id: game-build
+    attributes:
+      label: Steam build and game version
+      placeholder: Steam build 26977304, game version 0.45.4.4930-Stable
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what the menu or the game did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Load a save
+        2. Open the menu with Insert
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: Drag PermafrostModMenu.log here. It is next to the DLL. If you have injected the menu again since the problem, attach PermafrostModMenu-previous.log instead.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I was playing single player.
+          required: true
+        - label: I downloaded the menu from this repository or the Nexus Mods page.
+          required: true

@@ -19,17 +19,17 @@
 
 | | |
 |---|---|
-| **Menu version** | V1.0.9, released 2026-12-01 |
-| **Game** | Permafrost on Steam, build 26977304 (game version 0.45.4.4930-Stable) |
+| **Menu version** | V1.1.0, released 2026-12-30 |
+| **Game** | Permafrost on Steam, build 27628713 (game version 0.46.4.5042-Stable) |
 | **Platform** | Windows x64 |
 | **Play mode** | Single player only |
-| **Download** | [`PermafrostModMenu-1.0.9.zip`](https://github.com/iJLEV/Permafrost-Mod-Menu-Releases/releases/download/v1.0.9/PermafrostModMenu-1.0.9.zip) (1.3 MB) |
+| **Download** | [`PermafrostModMenu-1.1.0.zip`](https://github.com/iJLEV/Permafrost-Mod-Menu-Releases/releases/download/v1.1.0/PermafrostModMenu-1.1.0.zip) (1.4 MB) |
 
 This repository holds the release downloads only. The source code is private.
 
 ## Before you install
 
-- V1.0.9 is verified for Steam build 26977304. On other builds the menu first compares every game structure and function it uses with the running game, and switches off only the features whose parts changed.
+- V1.1.0 is verified for Steam build 27628713. On other builds the menu first compares every game structure and function it uses with the running game, and switches off only the features whose parts changed.
 - Every feature switches off if another player connects.
 - You need your own DLL injector. None is included.
 - Back up your save before you change quests, blueprints or stack sizes, reveal the map or use Dev Places.
@@ -37,7 +37,7 @@ This repository holds the release downloads only. The source code is private.
 ## Install
 
 1. If you are upgrading, close Permafrost and back up your save folder.
-2. Extract `PermafrostModMenu-1.0.9.zip` to a folder you can write to. Keep `PermafrostModMenu.dll`, the `lang` folder, the documents and the `licenses` folder together.
+2. Extract `PermafrostModMenu-1.1.0.zip` to a folder you can write to. Keep `PermafrostModMenu.dll`, the `lang` folder, the documents and the `licenses` folder together.
 3. Start Permafrost and load a single-player save.
 4. Inject `PermafrostModMenu.dll` into `Permafrost-Win64-Shipping.exe` with your injector.
 5. Press **Insert** to open or close the menu. You can rebind it in Settings.
@@ -99,14 +99,14 @@ The menu in these pictures is a preview with demo data. Names and numbers, such 
 Each release lists the SHA-256 of its ZIP and has a `.sha256` file next to it. In PowerShell:
 
 ```powershell
-Get-FileHash .\PermafrostModMenu-1.0.9.zip -Algorithm SHA256
+Get-FileHash .\PermafrostModMenu-1.1.0.zip -Algorithm SHA256
 ```
 
-For V1.0.9 the result must be `798DE3DCAE3488CF197908FA7BE7BAD6CEB7B8C9C0F72CC3AFF992CDD2380FA6`. Inside the ZIP, `MANIFEST.sha256` lists every file.
+For V1.1.0 the result must be `C26183A26A1096578C16EF55741D3EC083EDCA37D9E24050613D1DA8163DEE18`. Inside the ZIP, `MANIFEST.sha256` lists every file.
 
 ## Antivirus warnings
 
-The menu hooks functions inside the running game. Some malware uses the same method, so some antivirus programs flag DLLs like this one even when they are clean. Download the menu only from this page or the Nexus Mods page, and check the SHA-256 above. The menu does not connect to the internet and does not include an injector. [SECURITY.md](SECURITY.md) lists what it reads and writes.
+The menu hooks functions inside the running game. Some malware uses the same method, so some antivirus programs flag DLLs like this one even when they are clean. V1.1.0 is built to reduce these false positives: it installs its hooks with Microsoft Detours, which does not suspend the game's threads; it carries version and publisher details like an ordinary Windows library; and it stays inert if anything other than Permafrost loads it. If your antivirus still flags it, it is a false positive. Download the menu only from this page or the Nexus Mods page, and check the SHA-256 above. The menu does not connect to the internet and does not include an injector. [SECURITY.md](SECURITY.md) lists what it reads and writes.
 
 ## Updating and uninstalling
 
@@ -121,6 +121,6 @@ If the menu does not appear, read `PermafrostModMenu.log` next to the DLL. To re
 
 Project, testing and translations: **JLEV**.
 
-The menu uses [Dear ImGui](https://github.com/ocornut/imgui) (MIT), [MinHook](https://github.com/TsudaKageyu/minhook) (BSD), the Barlow, Rajdhani and Michroma fonts (SIL Open Font License 1.1) and Material Symbols icons (Apache 2.0). Their full license texts are in the `licenses` folder of every release ZIP.
+The menu uses [Dear ImGui](https://github.com/ocornut/imgui) (MIT), [Microsoft Detours](https://github.com/microsoft/Detours) (MIT), the Barlow, Rajdhani and Michroma fonts (SIL Open Font License 1.1) and Material Symbols icons (Apache 2.0). Their full license texts are in the `licenses` folder of every release ZIP.
 
 The menu itself is proprietary: see [LICENSE.txt](LICENSE.txt). Permafrost Mod Menu is a fan-made mod. It is not made, supported or endorsed by the makers of Permafrost.

@@ -2,6 +2,37 @@
 
 Every version of the Permafrost Mod Menu by JLEV. Downloads are on the [Releases page](https://github.com/iJLEV/Permafrost-Mod-Menu-Releases/releases). Releases before V1.0.9 are on the [Nexus Mods page](https://www.nexusmods.com/permafrost/mods/21).
 
+## V1.1.0 (2026-12-30)
+
+### Game support
+
+- Supports Steam build 27628713 (game version 0.46.4.5042-Stable), the December 2026 game update. V1.0.9 was made for Steam build 26977304. The menu is built against an SDK dumped from this build.
+- The live clock follows the game's change to its sky clock. Every feature's game check passes on the new build (670 of 670 types).
+
+### Hook engine
+
+- The menu now installs its hooks with **Microsoft Detours** instead of MinHook. Detours places the hooks without suspending the game's threads, so security software is less likely to mistake the menu for something harmful.
+- MinHook stays in the source as a fallback, but the released DLL is built with Detours.
+
+### Antivirus hardening
+
+- The DLL carries version and publisher details, like an ordinary Windows library.
+- It is built plainly: standard optimisation, no whole-program link step, and an unused Windows shell import removed.
+- It stays inert if anything other than Permafrost loads it, so a scanner that opens it on its own sees nothing happen.
+- The log file is closed cleanly when you unload the menu, so injecting again in the same game session logs properly.
+- If your antivirus still flags the DLL, it is a false positive. The SHA-256 on the release lets you confirm you have the exact file that was published.
+
+### Features
+
+- Every V1.0.9 feature is kept unchanged. There are no new menu options in this version.
+
+### Frameworks and tools
+
+- Dear ImGui 1.93.1 and Microsoft Detours 4.0.1.
+- SDK regenerated with Dumper-7 from the new game build.
+- Built with MSVC 14.44.35207.
+- 865 menu strings in English and eight translations.
+
 ## V1.0.9 (2026-12-01)
 
 ### Game support
